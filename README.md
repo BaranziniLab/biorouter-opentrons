@@ -4,7 +4,7 @@ A Biorouter extension for Opentrons Flex protocols.
 
 Simulate Opentrons Flex protocols with the opentrons package and look up the labware definitions it ships, plus Opentrons shared data on GitHub. Biorouter asks before each simulation, which runs the protocol's Python. No key needed.
 
-Current version: **0.3.1**
+Current version: **0.3.2**
 
 Releases and source: https://github.com/BaranziniLab/biorouter-opentrons/releases
 
