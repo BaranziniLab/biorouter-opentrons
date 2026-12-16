@@ -2,7 +2,7 @@
   "name": "opentronsagent",
   "display_name": "OpentronsAgent",
   "description": "Simulate Opentrons Flex protocols with the opentrons package and look up the labware definitions it ships, plus Opentrons shared data on GitHub. Biorouter asks before each simulation, which runs the protocol's Python. No key needed.",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "entry_point": "opentronsagent",
   "repository": "https://github.com/BaranziniLab/OpentronsAgent",
   "license": "Apache-2.0",
